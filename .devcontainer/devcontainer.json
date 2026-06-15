@@ -10,7 +10,7 @@
       "version": "3.11"
     },
     // Node LTS (needed for Azure Functions Core Tools)
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "lts"
     },
     // Azure CLI
